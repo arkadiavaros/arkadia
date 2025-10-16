@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naturopata per Umani & Animali</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    body {
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+    
+    .naturopata-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      background: #fff;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    }
+    
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(120deg, #e8f5e9 0%, #c8e6c9 100%);
+      border-radius: 12px;
+      padding: 40px 20px;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    
+    .hero h1 {
+      font-size: 2.5rem;
+      color: #2e7d32;
+      margin-bottom: 15px;
+    }
+    
+    .hero p {
+      font-size: 1.2rem;
+      color: #1b5e20;
+      max-width: 700px;
+      margin: 0 auto 25px;
+    }
+    
+    .btn {
+      display: inline-block;
+      background: #2e7d32;
+      color: white;
+      padding: 12px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s;
+      border: 2px solid #2e7d32;
+    }
+    
+    .btn:hover {
+      background: #1b5e20;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    
+    /* Servizi */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      margin-bottom: 40px;
+    }
+    
+    .service-card {
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+    }
+    
+    .service-card:hover {
+      transform: translateY(-10px);
+    }
+    
+    .service-img {
+      height: 200px;
+      background: #e8f5e9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #2e7d32;
+      font-size: 2.5rem;
+    }
+    
+    .service-content {
+      padding: 20px;
+    }
+    
+    .service-content h3 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+    
+    /* Contatti */
+    .contact {
+      background: #e8f5e9;
+      border-radius: 12px;
+      padding: 30px;
+      text-align: center;
+    }
+    
+    .contact h2 {
+      color: #2e7d32;
+      margin-bottom: 20px;
+    }
+    
+    .contact-methods {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin: 25px 0;
+    }
+    
+    .contact-method {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #1b5e20;
+      font-weight: bold;
+    }
+    
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 20px 0;
+      color: #666;
+      font-size: 0.9rem;
+      border-top: 1px solid #eee;
+    }
+    
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .contact-methods {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="naturopata-container">
+    
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <h1>Naturopata per Umani & Animali</h1>
+      <p>Ritrova l'armonia naturale con consulenze personalizzate, rimedi fitoterapici e massaggi olistici</p>
+      <a href="https://forms.gle/tuo-link-google-forms" class="btn">
+        <i class="fas fa-calendar-alt"></i> Prenota una consulenza
+      </a>
+    </section>
+    
+    <!-- SERVIZI -->
+    <section>
+      <h2 style="text-align: center; color: #2e7d32; margin-bottom: 20px;">I miei servizi</h2>
+      <div class="services">
+        
+        <!-- Umani -->
+        <div class="service-card">
+          <div class="service-img">
+            <i class="fas fa-user"></i>
+          </div>
+          <div class="service-content">
+            <h3>Per Umani</h3>
+            <ul style="list-style: none; padding-left: 0;">
+              <li>• Consulenze naturopatiche</li>
+              <li>• Diete personalizzate</li>
+              <li>• Massaggi olistici</li>
+              <li>• Rimedi fitoterapici</li>
+            </ul>
+          </div>
+        </div>
+        
+        <!-- Animali -->
+        <div class="service-card">
+          <div class="service-img">
+            <i class="fas fa-dog"></i>
+          </div>
+          <div class="service-content">
+            <h3>Per Animali</h3>
+            <ul style="list-style: none; padding-left: 0;">
+              <li>• Alimentazione naturale</li>
+              <li>• Rimedi floreali</li>
+              <li>• Massaggi per cani/gatti</li>
+              <li>• Consulenze comportamentali</li>
+            </ul>
+          </div>
+        </div>
+        
+        <!-- Workshop -->
+        <div class="service-card">
+          <div class="service-img">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="service-content">
+            <h3>Workshop</h3>
+            <ul style="list-style: none; padding-left: 0;">
+              <li>• Corso base naturopatia</li>
+              <li>• Alimentazione per animali domestici</li>
+              <li>• Eventi mensili</li>
+              <li>• Materiale didattico incluso</li>
+            </ul>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+    
+    <!-- CONTATTI -->
+    <section class="contact">
+      <h2>Restiamo in contatto</h2>
+      <p style="margin-bottom: 20px;">Hai domande? Sono a tua disposizione per una consulenza gratuita</p>
+      
+      <div class="contact-methods">
+        <div class="contact-method">
+          <i class="fas fa-phone"></i> 333 1234567
+        </div>
+        <div class="contact-method">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </div>
+        <div class="contact-method">
+          <i class="fas fa-envelope"></i> info@tuosito.com
+        </div>
+      </div>
+      
+      <a href="https://forms.gle/tuo-link-google-forms" class="btn">
+        <i class="fas fa-calendar-alt"></i> Prenota ora
+      </a>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>© 2024 Naturopata Umani & Animali | Tutti i diritti riservati</p>
+      <p>Riconosciuta come Naturopata Professionale | P.IVA 1234567890</p>
+    </footer>
+    
+  </div>
+</body>
+</html>
